@@ -4,14 +4,16 @@ Sei un operaio con il martello e la città è piena di palazzi da buttare giù. 
 
 ![Demolition Rush](screenshots/v0.19.0/menu.png)
 
-## ⬇️ Scarica (versione di prova 0.19.2)
+## ⬇️ Scarica (versione di prova 0.20.0)
 
 | Sistema | Download |
 |---|---|
-| **Windows** (10 / 11, 64 bit) | [DemolitionRush_v0.19.2_windows.zip](https://github.com/ItsMisus/demolition-rush/releases/download/v0.19.2/DemolitionRush_v0.19.2_windows.zip) (61 MB) |
-| **Mac** (chip Apple e Intel) | [DemolitionRush_v0.19.2_mac.zip](https://github.com/ItsMisus/demolition-rush/releases/download/v0.19.2/DemolitionRush_v0.19.2_mac.zip) (84 MB) |
+| **Windows** (10 / 11, 64 bit) | [DemolitionRush_v0.20.0_windows.zip](https://github.com/ItsMisus/demolition-rush/releases/download/v0.20.0/DemolitionRush_v0.20.0_windows.zip) (54 MB) |
+| **Mac** (chip Apple e Intel) | [DemolitionRush_v0.20.0_mac.zip](https://github.com/ItsMisus/demolition-rush/releases/download/v0.20.0/DemolitionRush_v0.20.0_mac.zip) (77 MB) |
 
 Tutte le versioni, con l'elenco delle novità, sono nella pagina [Releases](https://github.com/ItsMisus/demolition-rush/releases).
+
+**Novità della 0.20** — Avvio con «team Misu» e simbolo di salvataggio; i cani pattugliano la strada; oro nelle run con quattro carte nuove e la carta Zampe veloci; bombola di propano corretta; negozio dei picconi e pagina Operai rifatti, con sei tute da comprare con le monete; con E riscuoti tutti i contratti; carte e notifiche più leggibili; primo cane e primi secondi extra prima.
 
 **Novità della 0.19.2** — Il negozio degli attrezzi ha quattro picconi per riga e un confronto con l’attrezzo equipaggiato. Aggiornate le icone pixel art e i nodi dell’albero delle abilità.
 
