@@ -4,12 +4,12 @@ Sei un operaio con il martello e la città è piena di palazzi da buttare giù. 
 
 ![Demolition Rush](screenshots/v0.19.0/menu.png)
 
-## ⬇️ Scarica (versione di prova 0.20.1)
+## ⬇️ Scarica (versione di prova 0.23.0)
 
 | Sistema | Download |
 |---|---|
-| **Windows** (10 / 11, 64 bit) | [DemolitionRush_v0.20.1_windows.zip](https://github.com/ItsMisus/demolition-rush/releases/download/v0.20.1/DemolitionRush_v0.20.1_windows.zip) (54 MB) |
-| **Mac** (chip Apple e Intel) | [DemolitionRush_v0.20.1_mac.zip](https://github.com/ItsMisus/demolition-rush/releases/download/v0.20.1/DemolitionRush_v0.20.1_mac.zip) (77 MB) |
+| **Windows** (10 / 11, 64 bit) | [DemolitionRush_v0.23.0_windows.zip](https://github.com/ItsMisus/demolition-rush/releases/download/v0.23.0/DemolitionRush_v0.23.0_windows.zip) (55 MB) |
+| **Mac** (chip Apple e Intel) | [DemolitionRush_v0.23.0_mac.zip](https://github.com/ItsMisus/demolition-rush/releases/download/v0.23.0/DemolitionRush_v0.23.0_mac.zip) (78 MB) |
 
 Tutte le versioni, con l'elenco delle novità, sono nella pagina [Releases](https://github.com/ItsMisus/demolition-rush/releases).
 
