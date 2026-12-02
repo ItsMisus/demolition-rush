@@ -2,8 +2,6 @@
 
 Fai l'operaio di notte e la città è piena di palazzi da buttare giù. Hai pochi secondi per ogni giornata di lavoro: demolisci più palazzi che puoi a colpi di piccone, raccogli i mattoni che volano e scegli i potenziamenti quando sali di livello. A fine giornata torni al cantiere base e spendi quello che hai guadagnato per diventare più forte.
 
-![Demolition Rush](screenshots/v0.19.0/menu.png)
-
 ## ⬇️ Scarica (versione di prova 0.29.1)
 
 | Sistema | Download |
@@ -45,20 +43,6 @@ Dentro ogni zip c'è un file `LEGGIMI.txt` con tutti i dettagli.
 | Cantiere base | Invio = nuova run, Q / E = cambia sezione | Start = nuova run, LB / RB = cambia sezione |
 
 I tasti si possono cambiare in Impostazioni → Comandi.
-
-## Screenshot
-
-![Scegli il salvataggio](screenshots/v0.19.0/salvataggi.png)
-![Il primo avvio: scegli la luminosità della notte](screenshots/v0.18.0/primo_avvio.png)
-![La Periferia di notte, col temporale](screenshots/v0.17.1/periferia.png)
-![Il Porto al tramonto, con l'arcobaleno](screenshots/v0.17.1/porto.png)
-![La Zona industriale durante l'invasione aliena](screenshots/v0.17.1/industria.png)
-![Il Centro di giorno](screenshots/v0.17.1/centro.png)
-![Una sfida di Gino](screenshots/v0.17.1/sfida.png)
-![Scelta dei potenziamenti](screenshots/v0.17.1/carte.png)
-![Il cantiere base e l'albero delle abilità](screenshots/v0.17.1/cantiere.png)
-![La mappa della città](screenshots/v0.17.1/citta.png)
-![I contratti di Gino](screenshots/v0.17.1/contratti.png)
 
 ## Dimmi cosa ne pensi
 
